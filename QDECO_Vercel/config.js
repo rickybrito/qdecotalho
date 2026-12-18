@@ -16,7 +16,7 @@ window.CONFIG={
  {id:'bcurta',n:'Babalaza curta',p:650,u:'kg',img:'images/bcurta.webp'},
  {id:'bcomp',n:'Babalaza comprida',p:750,u:'kg',img:'images/bcomp.webp'},
  {id:'coxas',n:'Coxas de frango',p:2150,u:'saco',img:'images/coxas.webp'},
- {id:'asas',n:'Asas de frango',p:2150,u:'saco',img:'images/asas.webp'},
+ {id:'asas',n:'Asinhas',p:2150,u:'saco',img:'images/asas.webp'},
  {id:'bife',n:'Bife prego',p:900,u:'kg',img:'images/bife.webp'}
   ]
 };

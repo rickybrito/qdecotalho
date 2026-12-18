@@ -4,59 +4,274 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#050505">
-<title>Talho QDECO</title>
-<meta name="description" content="O seu talho virtual. Temos preços imperdíveis.">
-<meta property="og:title" content="Q DECO · O seu talho virtual">
-<meta property="og:description" content="Temos preços imperdíveis. Faça já a sua encomenda.">
+<meta name="description" content="Lista de preços do talho QDECO. Escolha os cortes e envie o pedido pelo WhatsApp.">
+<meta property="og:title" content="Talho QDECO">
+<meta property="og:description" content="Lista de preços. Escolha os cortes e envie o pedido pelo WhatsApp.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 44 56%27%3E%3Cpath d=%27M22 2c2 9 12 15 12 28a12 12 0 0 1-24 0c0-6 3-9 5-12 1 4 3 6 5 6-2-9 0-15 2-22z%27 fill=%27%23E15A0A%27/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="images/hero.webp" type="image/webp">
+<title>Lista de Preços · QDECO</title>
+<link rel="preload" as="image" href="../images/hero.webp" type="image/webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* Página única de anúncio: marca, uma frase do flyer, botão Encomenda, localização */
-:root{--bg:#050505;--panel:#121110;--line:#2a2522;--gold:#C9A24B;--red:#A41D13;--fire:#E15A0A;--cream:#F7F3E9;--mute:#c9baa6;
+/* Layout: cabeçalho de marca, filtros, grelha de cortes, barra de carrinho fixa em baixo */
+:root{--bg:#050505;--panel:#121110;--line:#2a2522;--gold:#C9A24B;--red:#A41D13;--fire:#E15A0A;--cream:#F7F3E9;--mute:#b9aa97;
 --display:'Cinzel','Trajan Pro',Georgia,serif;--body:'Montserrat',system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:linear-gradient(180deg,rgba(5,5,5,.55) 0%,rgba(5,5,5,.8) 70%,var(--bg) 100%),radial-gradient(70% 45% at 50% 30%,rgba(225,96,31,.3),rgba(5,5,5,0) 70%),url(images/hero.webp) center top/cover no-repeat,var(--bg);color:var(--cream);font-family:var(--body);font-size:15px;line-height:1.5;-webkit-tap-highlight-color:transparent}
-a{color:inherit;touch-action:manipulation}
-:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+body{margin:0;background:var(--bg);color:var(--cream);font-family:var(--body);font-size:15px;line-height:1.5;padding-bottom:calc(96px + env(safe-area-inset-bottom));-webkit-tap-highlight-color:transparent}
+body.lock{overflow:hidden}
+button,a{touch-action:manipulation}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-main{flex:1;width:100%;max-width:440px;margin:0 auto;padding:44px 20px 20px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.flame{width:52px;height:66px;display:block;margin-bottom:6px}
-.brand{font-family:var(--display);font-weight:700;font-size:52px;letter-spacing:.04em;color:var(--gold);line-height:1;margin:0}
-.brand span{color:var(--cream)}
-.tag{font-family:var(--display);letter-spacing:.28em;font-size:12px;color:var(--gold);margin:12px 0 0}
-.say{font-family:var(--display);font-size:22px;margin:22px 0 0;letter-spacing:.03em}
-.strip{display:flex;gap:10px;justify-content:center;margin:24px 0 0}
-.strip i{width:68px;height:68px;border-radius:50%;border:2px solid var(--gold);background-size:cover;background-position:center;box-shadow:0 6px 14px rgba(0,0,0,.5)}
-.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:30px;min-height:60px;border-radius:14px;background:linear-gradient(180deg,#f0701f,var(--fire));color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.08em;box-shadow:0 10px 24px rgba(225,96,31,.35)}
-.cta svg{width:22px;height:22px}
-.cta:active{transform:translateY(1px)}
-.info{margin-top:22px;width:100%;border:1px solid var(--line);border-radius:14px;background:rgba(18,17,16,.88);padding:16px;display:grid;gap:12px}
-.info b{font-family:var(--display);font-size:17px;display:block}
-.info span{color:var(--mute);font-size:14px}
-.info a.map{justify-self:center;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--gold);border-radius:10px;color:var(--gold);text-decoration:none;font-weight:600;font-size:14px}
-footer{padding:18px 16px calc(18px + env(safe-area-inset-bottom));display:flex;justify-content:center}
-.zyp{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:12px;background:rgba(5,5,5,.6)}
-.zyp img{height:20px;width:auto;display:block}
 </style>
 </head>
 <body>
-<main>
+
+<style>
+.hero{padding:40px 16px 30px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,rgba(5,5,5,.58) 0%,rgba(5,5,5,.78) 60%,var(--bg) 100%),radial-gradient(70% 60% at 50% 38%,rgba(225,96,31,.28),rgba(5,5,5,0) 70%),url(../images/hero.webp) center/cover no-repeat,var(--bg)}
+.flame{width:44px;height:56px;display:block;margin:0 auto 4px}
+.brand{font-family:var(--display);font-weight:700;font-size:42px;letter-spacing:.04em;color:var(--gold);line-height:1;margin:0}
+.brand span{color:var(--cream)}
+.tag{font-family:var(--display);letter-spacing:.28em;font-size:11px;color:var(--gold);margin:10px 0 0}
+.lead{max-width:520px;margin:16px auto 0;color:var(--mute);font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:16px}
+.chip{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:10px 11px;min-height:40px;display:inline-flex;align-items:center;color:var(--cream);text-decoration:none;background:var(--panel)}
+</style>
+<header class="hero">
   <svg class="flame" viewBox="0 0 44 56" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#A41D13"/><stop offset=".6" stop-color="#E15A0A"/><stop offset="1" stop-color="#f08a3a"/></linearGradient></defs><path d="M22 2c2 9 12 15 12 28a12 12 0 0 1-24 0c0-6 3-9 5-12 1 4 3 6 5 6-2-9 0-15 2-22z" fill="url(#fg)"/><path d="M22 28c1 4 5 6 5 11a5 5 0 0 1-10 0c0-3 3-5 5-11z" fill="#f7c27a" opacity=".85"/></svg>
   <h1 class="brand">Q <span>DECO</span></h1>
   <p class="tag">★ O SEU TALHO VIRTUAL ★</p>
-  <p class="say">Temos preços imperdíveis</p>
-  <div class="strip" aria-hidden="true"><i style="background-image:url(images/tbone.webp)"></i><i style="background-image:url(images/alcatra.webp)"></i><i style="background-image:url(images/chp.webp)"></i><i style="background-image:url(images/bife.webp)"></i></div>
-  <a class="cta" id="cta" href="menu/">Encomenda <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  <div class="info">
-    <div><b>Entregas ao domicílio</b></div>
-    <div><b>Condomínio ZPT, A0E</b></div>
-    <a class="map" href="https://www.google.com/maps/search/?api=1&query=Condom%C3%ADnio%20ZPT%20Maputo" target="_blank" rel="noopener">Como chegar</a>
+  <p class="lead">Escolha os cortes, monte o pedido e envie-o pelo WhatsApp.</p>
+  <div class="chips"><a class="chip" href="#cortes">Ver cortes</a><a class="chip" href="#como">Como encomendar</a><a class="chip" href="#local">Onde estamos</a></div>
+</header>
+
+<style>
+.wrap{max-width:980px;margin:0 auto;padding:0 16px}
+.sec{padding:26px 0 8px}
+.sec h2{font-family:var(--display);font-size:22px;letter-spacing:.06em;margin:0 0 4px;color:var(--gold)}
+.sub{color:var(--mute);font-size:13px;margin:0 0 14px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 16px;font-size:13px;font-weight:500}
+.tab[aria-pressed="true"]{background:var(--gold);color:#050505;border-color:var(--gold);font-weight:700}
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+@media(min-width:620px){.grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.ph{aspect-ratio:1/1;overflow:hidden;display:flex;align-items:flex-end;padding:12px 14px;position:relative;background:linear-gradient(135deg,#5b2418,#2b1a13)}
+.ph.porco{background:linear-gradient(135deg,#6b3a22,#2b1a13)}
+.ph.frango{background:linear-gradient(135deg,#7a5a1e,#2b1a13)}
+.ph.fumado{background:linear-gradient(135deg,#4a2a16,#1f130d)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.ph.has img{filter:none}
+.ph.cut{background:radial-gradient(circle at 50% 50%,#3a1a10 0%,#150c08 70%)}
+.ph.cut img{object-fit:contain;padding:10px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
+
+
+.ph .kind{position:relative;z-index:1;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.ph .soon{position:absolute;top:10px;right:12px;font-size:10px;color:#e6d6bd;opacity:.75}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:10px;flex:1}
+.name{font-family:var(--display);font-weight:700;font-size:18px;line-height:1.2;margin:0}
+.price{display:flex;align-items:baseline;gap:6px;font-variant-numeric:tabular-nums}
+.price b{font-size:22px;color:var(--fire);font-weight:700}
+.price small{color:var(--mute);font-size:12px}
+.note{font-size:11.5px;color:var(--mute);margin:-4px 0 0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.step{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.step button{width:46px;height:46px;border:0;background:transparent;font-size:20px;line-height:1}
+.step button:hover{background:#3a2a20}
+.step output{min-width:60px;text-align:center;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.add{flex:1;border:0;border-radius:10px;background:var(--red);color:#fff;font-weight:700;padding:12px;min-height:46px;font-size:15px}
+.add:hover{background:#bf2418}
+.add.in{background:#1f5a3a}
+</style>
+<main class="wrap">
+<section class="sec" id="cortes">
+  <h2>Lista de Preços</h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.st{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px}
+.st i{font-style:normal;font-family:var(--display);font-size:26px;color:var(--gold)}
+.st p{margin:4px 0 0;font-size:13.5px}
+.warn{margin-top:12px;font-size:13px;color:var(--mute);border-left:3px solid var(--fire);padding:2px 0 2px 12px}
+</style>
+<section class="sec" id="como">
+  <h2>Como encomendar</h2>
+  <div class="steps">
+    <div class="st"><i>1</i><p>Escolha os cortes e as quantidades.</p></div>
+    <div class="st"><i>2</i><p>Abra o carrinho e confira a lista.</p></div>
+    <div class="st"><i>3</i><p>Envie o pedido pelo WhatsApp.</p></div>
   </div>
+</section>
+
+<style>
+.loc{display:grid;grid-template-columns:1fr;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+@media(min-width:700px){.loc{grid-template-columns:1.2fr 1fr;align-items:center}}
+.loc h3{font-family:var(--display);margin:0 0 4px;font-size:19px}
+.loc p{margin:0 0 10px;color:var(--mute)}
+.btn{display:inline-block;background:var(--gold);color:#050505;font-weight:700;text-decoration:none;border-radius:10px;padding:11px 16px;font-size:14px}
+.btn.alt{background:transparent;color:var(--cream);border:1px solid var(--gold)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<section class="sec" id="local">
+  <h2>Onde estamos</h2>
+  <div class="loc">
+    <div>
+      <h3>Condomínio ZPT, A0E</h3>
+      <p>Entregas ao domicílio.</p>
+      <div class="btns">
+        <a class="btn" id="mapLink" href="#" target="_blank" rel="noopener">Como chegar</a>
+        <a class="btn alt" id="waLink" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </div>
+    </div>
+    <p id="phoneTxt" style="margin:0"></p>
+  </div>
+</section>
 </main>
-<footer><a class="zyp" href="https://wa.me/258879797928" target="_blank" rel="noopener" aria-label="Catálogo digital criado pela ZYP. Falar com a ZYP no WhatsApp"><span>Catálogo digital criado pela</span><img src="images/zyp-logo-branco.png" alt="ZYP" width="60" height="21"></a></footer>
+
+<style>
+footer{max-width:980px;margin:28px auto 0;padding:18px 16px;border-top:1px solid var(--line);color:var(--mute);font-size:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.zyp{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.zyp:hover{border-color:var(--gold)}
+.zyp img{height:20px;width:auto;display:block}
+.bar{position:fixed;left:0;right:0;bottom:0;background:rgba(5,5,5,.96);border-top:1px solid var(--gold);padding:12px 16px calc(12px + env(safe-area-inset-bottom));z-index:20}
+.bar .in{max-width:980px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar .tot small{display:block;color:var(--mute);font-size:11px}
+.bar .tot b{font-size:20px;color:var(--gold);font-variant-numeric:tabular-nums}
+.open{border:0;background:var(--fire);color:#fff;font-weight:700;border-radius:10px;padding:14px 20px;min-height:48px;font-size:15px}
+.open[disabled]{background:#4a372b;color:#9c8c7a;cursor:not-allowed}
+.shade{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:30;display:none}
+.shade.on{display:block}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:92%;max-height:92dvh;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;background:var(--panel);border-radius:18px 18px 0 0;border-top:2px solid var(--gold);z-index:40;padding:18px 16px calc(18px + env(safe-area-inset-bottom));display:none}
+.sheet.on{display:block}
+.sheet .in{max-width:560px;margin:0 auto}
+.sheet h3{font-family:var(--display);color:var(--gold);margin:0 0 10px;font-size:21px;display:flex;justify-content:space-between;align-items:center}
+.x{border:1px solid var(--line);background:transparent;border-radius:10px;width:44px;height:44px;font-size:18px}
+.li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.li .n{font-weight:600}
+.li .q{color:var(--mute);font-size:12.5px}
+.li .p{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.li .rm{grid-column:1/-1;justify-self:start;background:none;border:0;color:var(--mute);font-size:13px;padding:10px 0 4px;text-decoration:underline}
+.sum{display:flex;justify-content:space-between;padding:14px 0 4px;font-size:18px;font-weight:700}
+.sum b{color:var(--fire);font-variant-numeric:tabular-nums}
+.f{display:grid;gap:10px;margin:12px 0}
+.f label{font-size:12px;color:var(--mute);display:grid;gap:4px}
+.f input,.f select,.f textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:10px;color:var(--cream);font:inherit;font-size:16px;padding:12px}
+.send{display:block;text-align:center;background:#1f9d55;color:#fff;font-weight:700;text-decoration:none;border-radius:12px;padding:16px;font-size:16px}
+.send.off{background:#4a372b;color:#9c8c7a;pointer-events:none}
+.fine{font-size:11.5px;color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);padding:16px 0}
+</style>
+<footer><span>QDECO · Condomínio ZPT, A0E</span><a class="zyp" href="https://wa.me/258879797928" target="_blank" rel="noopener" aria-label="Catálogo digital criado pela ZYP. Falar com a ZYP no WhatsApp"><span>Catálogo digital criado pela</span><img src="../images/zyp-logo-branco.png" alt="ZYP" width="60" height="21"></a></footer>
+
+<div class="bar"><div class="in">
+  <div class="tot"><small id="cnt">Carrinho vazio</small><b id="tot">0 MT</b></div>
+  <button class="open" id="open" type="button" disabled>Ver carrinho</button>
+</div></div>
+<div class="shade" id="shade"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Carrinho">
+  <div class="in">
+    <h3>O seu pedido <button class="x" id="close" type="button" aria-label="Fechar carrinho">×</button></h3>
+    <div id="lines"></div>
+    <div class="sum"><span>Total</span><b id="sumTot">0 MT</b></div>
+    <div class="f">
+      <label for="nm">O seu nome<input id="nm" type="text" autocomplete="name" placeholder="Nome"></label>
+      <input id="mode" type="hidden" value="Entrega ao domicílio">
+      <label for="addr" id="addrL">Morada da entrega<input id="addr" type="text" placeholder="Bairro, rua, ponto de referência"></label>
+      <label for="obs">Observações (opcional)<textarea id="obs" rows="2" placeholder="Ex.: cortar em bifes, embalar em 1 kg"></textarea></label>
+    </div>
+    <a class="send off" id="send" href="#" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+    <p class="fine">Abre o WhatsApp com o pedido já escrito. Só envia depois de carregar em enviar.</p>
+  </div>
+</section>
+
+<script src="../config.js"></script>
+<script>
+var WA=CONFIG.whatsapp, PHONE=CONFIG.telefone;
+var MAP='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(CONFIG.mapa);
+var P=CONFIG.produtos;
+var cart={}, draft={};
+try{var s=JSON.parse(localStorage.getItem('qdeco_cart')||'{}');if(s&&typeof s==='object')cart=s}catch(e){}
+function $(i){return document.getElementById(i)}
+function money(n){return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' MT'}
+function qty(u,q){return u==='kg'?String(q).replace('.',',')+' kg':(q*5)+' kg'}
+function stepOf(u){return u==='kg'?0.5:1}
+function find(id){return P.filter(function(x){return x.id===id})[0]}
+function save(){try{localStorage.setItem('qdeco_cart',JSON.stringify(cart))}catch(e){}}
+
+function grid(){
+  $('grid').innerHTML=P.map(function(x,i){
+    var d=draft[x.id]||stepOf(x.u)*(x.u==='kg'?2:1), inC=cart[x.id];
+    var price=x.u==='kg'?'<b>'+money(x.p)+'</b><small>/ kg</small>':'<b>'+money(x.p)+'</b><small>/ 5 kg</small>';
+    var note='';
+    return '<article class="card"><div class="ph'+(x.img?' has':'')+(x.cut?' cut':'')+'">'+(x.img?'<img src="../'+x.img+'" alt="'+x.n+'" loading="'+(i<2?'eager':'lazy')+'" decoding="async" width="640" height="640"'+(x.pos?' style="object-position:'+x.pos+'"':'')+'>':'')+'</div>'+
+    '<div class="body"><h3 class="name">'+x.n+'</h3><div class="price">'+price+'</div>'+note+
+    '<div class="row"><div class="step"><button type="button" data-a="m" data-id="'+x.id+'" aria-label="Menos">−</button><output>'+qty(x.u,d)+'</output><button type="button" data-a="p" data-id="'+x.id+'" aria-label="Mais">+</button></div>'+
+    '<button class="add'+(inC?' in':'')+'" type="button" data-a="add" data-id="'+x.id+'">'+(inC?'No carrinho':'Adicionar')+'</button></div></div></article>';
+  }).join('');
+}
+function total(){var t=0;for(var k in cart){var x=find(k);if(x)t+=x.u==='kg'?x.p*cart[k]:x.p*cart[k]}return t}
+function count(){return Object.keys(cart).length}
+function bar(){
+  var n=count();
+  $('cnt').textContent=n?n+(n===1?' corte no carrinho':' cortes no carrinho'):'Carrinho vazio';
+  $('tot').textContent=money(total());
+  $('open').disabled=!n;
+}
+function lines(){
+  var ids=Object.keys(cart).filter(function(k){return find(k)});
+  if(!ids.length){$('lines').innerHTML='<p class="empty">O carrinho está vazio.</p>';}
+  else $('lines').innerHTML=ids.map(function(k){var x=find(k),q=cart[k];
+    return '<div class="li"><span class="n">'+x.n+'</span><span class="p">'+money(x.p*q)+'</span><span class="q">'+qty(x.u,q)+' · '+money(x.p)+(x.u==='kg'?' / kg':' / 5 kg')+'</span><span></span><button class="rm" type="button" data-rm="'+k+'">Remover</button></div>';}).join('');
+  $('sumTot').textContent=money(total());
+  var del=$('mode').value.indexOf('Entrega')===0;
+  $('addrL').style.display=del?'grid':'none';
+  msg();
+}
+function msg(){
+  var ids=Object.keys(cart).filter(function(k){return find(k)});
+  var ok=ids.length&&$('nm').value.trim()&&($('mode').value.indexOf('Entrega')!==0||$('addr').value.trim());
+  var t='Olá QDECO! Quero fazer este pedido:\n\n';
+  ids.forEach(function(k){var x=find(k);t+='• '+x.n+' — '+qty(x.u,cart[k])+' — '+money(x.p*cart[k])+'\n'});
+  t+='\nTotal: '+money(total())+'\n';
+  t+='Nome: '+$('nm').value.trim()+'\n'+$('mode').value;
+  if($('mode').value.indexOf('Entrega')===0)t+=': '+$('addr').value.trim();
+  if($('obs').value.trim())t+='\nObs.: '+$('obs').value.trim();
+  var a=$('send');
+  a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+  a.className='send'+(ok?'':' off');
+  a.setAttribute('aria-disabled',ok?'false':'true');
+}
+function openSheet(on){document.body.classList.toggle('lock',on);$('sheet').classList.toggle('on',on);$('shade').classList.toggle('on',on);if(on)lines()}
+
+$('grid').addEventListener('click',function(e){
+  var b=e.target.closest('button[data-a]');if(!b)return;
+  var x=find(b.dataset.id),a=b.dataset.a,st=stepOf(x.u),min=st*(x.u==='kg'?1:1);
+  var d=draft[x.id]||(x.u==='kg'?1:1);
+  if(a==='m')draft[x.id]=Math.max(st,Math.round((d-st)*10)/10);
+  if(a==='p')draft[x.id]=Math.round((d+st)*10)/10;
+  if(a==='add'){cart[x.id]=d;save();bar()}
+  grid();
+});
+$('lines').addEventListener('click',function(e){var b=e.target.closest('[data-rm]');if(!b)return;delete cart[b.dataset.rm];save();bar();grid();lines();if(!count())openSheet(false)});
+$('open').addEventListener('click',function(){openSheet(true)});
+$('close').addEventListener('click',function(){openSheet(false)});
+$('shade').addEventListener('click',function(){openSheet(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')openSheet(false)});
+['nm','mode','addr','obs'].forEach(function(i){$(i).addEventListener('input',lines)});
+
+// Quantidade inicial: 1 kg (ou 5 kg no frango)
+P.forEach(function(x){draft[x.id]=1;if(cart[x.id])draft[x.id]=cart[x.id]});
+$('mapLink').href=MAP;
+$('waLink').href='https://wa.me/'+WA;
+$('phoneTxt').textContent='WhatsApp: '+PHONE;
+grid();bar();
+</script>
 </body>
 </html>
